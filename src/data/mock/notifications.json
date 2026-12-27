@@ -1,0 +1,6 @@
+[
+  {"id":"n1","title":"Nearby mechanics found","message":"Your recent search has sample matches nearby.","time":"Just now","read":false,"role":"customer"},
+  {"id":"n2","title":"New verified demo listing","message":"A sample listing has been added in your area.","time":"Yesterday","read":false,"role":"customer"},
+  {"id":"n3","title":"Business profile viewed","message":"A customer viewed your illustrative profile.","time":"12 min ago","read":false,"role":"mechanic"},
+  {"id":"n4","title":"Subscription reminder","message":"The Standard demo plan renews on 28 Dec 2026.","time":"Yesterday","read":true,"role":"mechanic"}
+]

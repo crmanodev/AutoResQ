@@ -1,0 +1,9 @@
+[
+  {"id":"bike","name":"Two Wheeler","description":"Bike or scooter","icon":"bike"},
+  {"id":"auto","name":"Three Wheeler","description":"Auto rickshaw","icon":"car"},
+  {"id":"car","name":"Car","description":"Car or SUV","icon":"car"},
+  {"id":"mini-truck","name":"Mini Truck","description":"Small commercial vehicle","icon":"truck"},
+  {"id":"truck","name":"Heavy Truck","description":"Heavy goods vehicle","icon":"truck"},
+  {"id":"bus","name":"Bus","description":"Passenger bus","icon":"bus"},
+  {"id":"other","name":"Other Vehicles","description":"Other vehicle types","icon":"wrench"}
+]

@@ -1,0 +1,4 @@
+[
+  {"id":"customer-demo","role":"customer","name":"Manoj","phone":"9876543210","language":"English"},
+  {"id":"mechanic-demo","role":"mechanic","name":"Rajesh Kumar","phone":"9876543211","language":"English"}
+]

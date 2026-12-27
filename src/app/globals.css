@@ -1,26 +1,19 @@
 @import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
-}
+:root{--navy:#101D32;--blue:#2563EB;--orange:#F59E0B;--bg:#F4F6FA;--ink:#172033;--muted:#69758A;--green:#16A34A;--red:#DC2626;--line:#E5EAF2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.45}
+button,input,select,textarea{font:inherit}
+button,a{transition:background-color .18s,color .18s,border-color .18s,transform .18s}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid #93c5fd;outline-offset:2px}
+button{cursor:pointer}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px;box-shadow:0 8px 28px rgba(16,29,50,.06)}
+.btn{min-height:44px;border:0;border-radius:12px;padding:10px 15px;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:750;color:#fff;background:var(--blue)}
+.btn-secondary{background:#eaf1ff;color:#1d4ed8}.btn-ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}.btn-danger{background:#fee2e2;color:#b91c1c}
+.field label{display:block;font-size:12px;font-weight:750;margin-bottom:6px}
+.field input,.field select,.field textarea,.control{width:100%;min-height:46px;border:1px solid #dce3ee;border-radius:12px;padding:11px 12px;background:#fff;color:var(--ink)}
+.field textarea{min-height:90px;resize:vertical}
+.pill{display:inline-flex;align-items:center;border-radius:999px;padding:5px 9px;font-size:11px;font-weight:800;background:#eaf1ff;color:#1d4ed8}
+.pill-green{background:#dcfce7;color:#15803d}.pill-orange{background:#fef3c7;color:#92400e}.pill-red{background:#fee2e2;color:#b91c1c}
+.muted{color:var(--muted)}.tiny{font-size:11px}.safe-bottom{padding-bottom:calc(88px + env(safe-area-inset-bottom))}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
